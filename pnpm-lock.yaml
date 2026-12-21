@@ -39,8 +39,8 @@ importers:
         specifier: ^2.1.1
         version: 2.1.1
       eve:
-        specifier: 0.17.1
-        version: 0.17.1(@opentelemetry/api@1.9.0)(@vercel/blob@2.5.0)(@vercel/functions@3.5.0(@aws-sdk/credential-provider-web-identity@3.972.13))(ai@7.0.0-beta.178(zod@4.4.2))(chokidar@5.0.0)(dotenv@17.4.2)(just-bash@3.0.1)(microsandbox@0.5.7)(next@16.2.9(@opentelemetry/api@1.9.0)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(react@19.2.6)
+        specifier: 0.18.0
+        version: 0.18.0(@opentelemetry/api@1.9.0)(@vercel/blob@2.5.0)(@vercel/functions@3.5.0(@aws-sdk/credential-provider-web-identity@3.972.13))(ai@7.0.0-beta.178(zod@4.4.2))(chokidar@5.0.0)(dotenv@17.4.2)(just-bash@3.0.1)(microsandbox@0.5.7)
       lucide-react:
         specifier: ^1.16.0
         version: 1.18.0(react@19.2.6)
@@ -1497,7 +1497,6 @@ packages:
   '@smithy/util-retry@4.3.6':
     resolution: {integrity: sha512-p6/FO1n2KxMeQyna067i0uJ6TSbb165ZhnRtCpWh4Foxqbfc6oW+XITaL8QkFJj3KFnDe2URt4gOhgU06EP9ew==}
     engines: {node: '>=18.0.0'}
-    deprecated: '@smithy/util-retry v4.3.6 contains a bug in Adaptive Retry, see https://github.com/smithy-lang/smithy-typescript/issues/1993. Upgrade to 4.3.7+'
 
   '@smithy/util-stream@4.5.25':
     resolution: {integrity: sha512-/PFpG4k8Ze8Ei+mMKj3oiPICYekthuzePZMgZbCqMiXIHHf4n2aZ4Ps0aSRShycFTGuj/J6XldmC0x0DwednIA==}
@@ -2274,45 +2273,24 @@ packages:
   estree-util-is-identifier-name@3.0.0:
     resolution: {integrity: sha512-hFtqIDZTIUZ9BXLb8y4pYGyk6+wekIivNVTcmvk8NoOh+VeRn5y6cEHzbURrWbfp1fIqdVipilzj+lfaadNZmg==}
 
-  eve@0.17.1:
-    resolution: {integrity: sha512-EI9+ohx9VMoYeoDXGGJqmrGbH0+tH5WH+hWWOBusx+pDD6ounZ8qyDL1UWIcSr1MR2lpXmaIWUPiTHOeqK7eQg==}
+  eve@0.18.0:
+    resolution: {integrity: sha512-vEYiZe5D3m1s0UvuS5oSsNaJ10PD3oXzmwY1dLxlRncPjHZNGlmb84fG//KOU/HI6AsQuL3/gvgxUuS48jCRnw==}
     engines: {node: '>=24'}
     hasBin: true
     peerDependencies:
       '@opentelemetry/api': ^1.0.0
-      '@sveltejs/kit': ^2.0.0
       ai: ^7.0.0
       braintrust: ^3.0.0
       just-bash: ^3.0.0
       microsandbox: ^0.5.0
-      next: ^16.0.0
-      nuxt: ^4.0.0
-      react: ^19.0.0
-      svelte: ^5.0.0
-      vite: ^8.0.0
-      vue: ^3.5.0
     peerDependenciesMeta:
       '@opentelemetry/api':
-        optional: true
-      '@sveltejs/kit':
         optional: true
       braintrust:
         optional: true
       just-bash:
         optional: true
       microsandbox:
-        optional: true
-      next:
-        optional: true
-      nuxt:
-        optional: true
-      react:
-        optional: true
-      svelte:
-        optional: true
-      vite:
-        optional: true
-      vue:
         optional: true
 
   eventsource-parser@3.0.8:
@@ -5775,7 +5753,7 @@ snapshots:
 
   estree-util-is-identifier-name@3.0.0: {}
 
-  eve@0.17.1(@opentelemetry/api@1.9.0)(@vercel/blob@2.5.0)(@vercel/functions@3.5.0(@aws-sdk/credential-provider-web-identity@3.972.13))(ai@7.0.0-beta.178(zod@4.4.2))(chokidar@5.0.0)(dotenv@17.4.2)(just-bash@3.0.1)(microsandbox@0.5.7)(next@16.2.9(@opentelemetry/api@1.9.0)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(react@19.2.6):
+  eve@0.18.0(@opentelemetry/api@1.9.0)(@vercel/blob@2.5.0)(@vercel/functions@3.5.0(@aws-sdk/credential-provider-web-identity@3.972.13))(ai@7.0.0-beta.178(zod@4.4.2))(chokidar@5.0.0)(dotenv@17.4.2)(just-bash@3.0.1)(microsandbox@0.5.7):
     dependencies:
       ai: 7.0.0-beta.178(zod@4.4.2)
       nitro: 3.0.260610-beta(@vercel/blob@2.5.0)(@vercel/functions@3.5.0(@aws-sdk/credential-provider-web-identity@3.972.13))(chokidar@5.0.0)(dotenv@17.4.2)
@@ -5783,8 +5761,6 @@ snapshots:
       '@opentelemetry/api': 1.9.0
       just-bash: 3.0.1
       microsandbox: 0.5.7
-      next: 16.2.9(@opentelemetry/api@1.9.0)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
-      react: 19.2.6
     transitivePeerDependencies:
       - '@azure/app-configuration'
       - '@azure/cosmos'
@@ -5820,6 +5796,7 @@ snapshots:
       - rollup
       - sqlite3
       - uploadthing
+      - vite
       - wrangler
       - xml2js
       - zephyr-agent

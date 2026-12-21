@@ -3,7 +3,7 @@ import { requestHomeRevalidation } from "@/agent/lib/web-revalidation";
 import { refreshRepositories } from "@/lib/repository-refresh";
 import { z } from "zod";
 
-export const maxDuration = 800;
+export const maxDuration = 300;
 
 const maxRefreshScanLimit = 500;
 const maxRefreshEnqueueLimit = 25;

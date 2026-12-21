@@ -9,7 +9,7 @@ import { parseGitHubRepoUrl } from "@/lib/github-repo-url";
 import { storageConfigurationErrorResponse } from "@/app/lib/storage-error";
 import { getEveServerHeaders, getOpenWikiEveUrl } from "../eve-client";
 
-export const maxDuration = 800;
+export const maxDuration = 300;
 
 const MAX_CHAT_MESSAGE_CHARS = 8_000;
 const MAX_CHAT_HISTORY_MESSAGE_CHARS = 4_000;

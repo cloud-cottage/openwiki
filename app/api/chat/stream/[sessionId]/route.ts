@@ -1,7 +1,7 @@
 import { NextRequest } from "next/server";
 import { getEveServerHeaders, getEveSessionStreamUrl } from "../../../eve-client";
 
-export const maxDuration = 800;
+export const maxDuration = 300;
 
 type ChatStreamRouteProps = {
   params: Promise<{

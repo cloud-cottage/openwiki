@@ -40,17 +40,15 @@
     "@tailwindcss/postcss": "^4.2.4",
     "@types/node": "^25.9.3",
     "@types/react": "19.2.15",
-    "@types/react-dom": "^19.2.3",
+    "@types/react-dom": "~19.2.3",
     "just-bash": "^3.0.0",
     "tailwindcss": "^4.2.4",
     "typescript": "6.0.3"
   },
-  "pnpm": {
-    "overrides": {
-      "dompurify": "3.4.11",
-      "mermaid": "11.15.0",
-      "postcss": "8.5.13",
-      "undici": "6.27.0"
-    }
+  "overrides": {
+    "dompurify": "3.4.11",
+    "mermaid": "11.15.0",
+    "postcss": "8.5.13",
+    "undici": "6.27.0"
   }
 }
